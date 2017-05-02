@@ -4,7 +4,7 @@
 
 Every chapter is in a separate top-level directory that contains a few different components:
 
-* `content.md`, a [Markdown](markdown) file that contains the text and HTML of the chapter;
+* `content.md`, a [Markdown](Markdown) file that contains the text and HTML of the chapter;
 * `functions.js`, chapter-specific code that is required by the chapter;
 * `styles.less`, chapter-specific styles in LESS format;
 * `glossary.json`, a JSON file that contains.
