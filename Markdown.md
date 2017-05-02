@@ -1,5 +1,3 @@
-# Mathigon Textbook Content
-
 Mathigon's courses are written in a special version of [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), that makes it easy to insert certain interactive components as well as arbitrary HTML. The files should always be called `content.md`, in the folder corresponding to the course.
 
 Note that some older courses are still written directly in [Jade/Pug](https://pugjs.org/api/getting-started.html), an HTML preprocessor.
