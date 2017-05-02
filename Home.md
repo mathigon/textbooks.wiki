@@ -1,17 +1,16 @@
-Mathigon is a mathematics education platform that uses interactive content together with machine learning to make learning more engaging and effective. This repository contains all the content, code and media asset for the different chapters.
+[Mathigon](https://mathigon.org) is a mathematics education platform that uses interactive content together with machine learning to make learning more engaging and effective. This repository contains all the content, code and media asset for the different chapters.
 
-Structure
+## Structure
 
 Every chapter is in a separate top-level directory that contains a few different components:
 
-content.md, a Markdown file that contains the text and HTML of the chapter;
-functions.js, chapter-specific code that is required by the chapter;
-styles.less, chapter-specific styles in LESS format;
-glossary.json, a JSON file that contains.
+* `content.md`, a [Markdown](markdown) file that contains the text and HTML of the chapter;
+* `functions.js`, chapter-specific code that is required by the chapter;
+* `styles.less`, chapter-specific styles in LESS format;
+* `glossary.json`, a JSON file that contains.
+
 In addition, chapters can contain many additional images, media and SVG files as required.
 
-We have
+## Shared
 
-Shared
-
-Content that is required by multiple chapters should be placed in the shared/ folder. This specifically includes the text and images for biography popups.
+Content that is required by multiple chapters should be placed in the `shared/` folder. This specifically includes the text and images for biography popups.
