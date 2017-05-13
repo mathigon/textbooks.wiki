@@ -9,7 +9,10 @@ Every chapter is in a separate top-level directory that contains a few different
 * `styles.less`, chapter-specific styles in LESS format;
 * `glossary.json`, a JSON file that contains all glossary items specific to this chapter. These can be referenced from within `content.md`.
 
-In addition, chapters can contain many additional images, media and SVG files as required.
+Chapters can also contain many additional images, media and SVG files as required.
+
+In addition to this documentation, please look at some of the existing chapters for guidance how to structure and format each of those files.
+
 
 ## Shared
 
