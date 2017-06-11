@@ -35,19 +35,19 @@ Ordered and unordered lists can be added just like in plain Markdown.
 
 
 ## Maths equations
-Content between backticks is parsed as LaTeX and converted to MathML.
+Content between backticks is parsed as [AsciiMath](http://asciimath.org/) and converted to MathML.
 ```
-The probability of rolling a 6 is `\frac{1}{6}`.
+The probability of rolling a 6 is `(1+x)/3`.
 ```
 ```html
-<p>The probability of rolling a 6 is <mfrac><mn>1</mn><mn>6</mn></mfrac>.</p>
+<p>The probability of rolling a 6 is <mfrac><mrow><mn>1</mn><mo>+</mo><mi>x</mi></mrow><mn>6</mn></mfrac>.</p>
 ```
 
 
 ## Blanks and Inputs
-_Blanks_ that need to be filled in by students can be created using angled brackets. These can either be a single number (input field) or multiple words separated by `|` (multiple choice popups). The first choice is always the correct one, but they are shuffled when displayed.
+_Blanks_ that need to be filled in by students can be created using double square brackets. These can either be a single number (input field) or multiple words separated by `|` (multiple choice popups). The first choice is always the correct one, but they are shuffled when displayed.
 ```
-There are numbers like <10.5> and <many|few|no> choices.
+There are numbers like [[10.5]] and [[many|few|no]] choices.
 ```
 ```html
 <p>There are numbers like <x-blank input="10.5"></x-blank> and <x-blank choices="many|few|no"></x-blank> choices.</p>
