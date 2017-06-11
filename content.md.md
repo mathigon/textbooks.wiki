@@ -50,7 +50,8 @@ _Blanks_ that need to be filled in by students can be created using double squar
 There are numbers like [[10.5]] and [[many|few|no]] choices.
 ```
 ```html
-<p>There are numbers like <x-blank input="10.5"></x-blank> and <x-blank choices="many|few|no"></x-blank> choices.</p>
+<p>There are numbers like <x-blank input="10.5"></x-blank> and
+   <x-blank choices="many|few|no"></x-blank> choices.</p>
 ```
 
 
@@ -68,7 +69,8 @@ This example would produce a slider for a variable `a` that is initially 1 and c
 ## Links, Biographies, Glossary, Targets
 There are a few other times of interactive content: links to external websites, biographies and glossary words that open a popup, as well as targets that, when hovered, point to specific other elements on the page (using CSS selectors).
 ```
-We can have [links](http://mathigon.org) or [biographies](.bio(gauss)) or [glossary words](.gloss(prime)) or [targets](=>#s1.bio)
+We can have [links](http://mathigon.org) or [biographies](bio:gauss) or
+[glossary words](gloss:prime) or [targets](=>#s1.bio)
 ```
 
 
