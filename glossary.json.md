@@ -4,7 +4,7 @@ A JSON file that contains all glossary items specific to this chapter. These can
 
 The JSON file is enclosed with { }
 
-A glossary item is made up of a glossary ID-string, a title and the text.
+A glossary item is made up of a x-ID-string, a title and the text.
 
 In this example, `millennium-prize` is the glossary ID-string, the title is `Millennium Prize Problems` and the text is written in HTML
 
