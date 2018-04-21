@@ -1,0 +1,1 @@
+![](https://mathigon.org/images/unused/divider-1.png)
